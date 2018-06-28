@@ -1,0 +1,1 @@
+## Dicionário para documentação de Tipos ou Mebros
