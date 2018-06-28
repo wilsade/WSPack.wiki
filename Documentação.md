@@ -1,0 +1,1 @@
+Módulo responsável por auxiliar na geração de summary do código fonte C#
