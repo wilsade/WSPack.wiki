@@ -5,5 +5,5 @@ Dentre elas, destacam-se:
 * Marcadores numerados;
 * Métricas;
 * Favoritos do TFS;
-* Documentação (geração de summary);
+* [Documentação](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o) (geração de summary);
 * Geração de Resource string;
