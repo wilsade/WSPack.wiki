@@ -1,0 +1,1 @@
+Definição de abreviações para _substrings_ presentes em nomes
