@@ -5,6 +5,7 @@ Principais vantagens:
 * Identifica Tipos e Membros já documentados no mesmo arquivo;
 * Recupera documentação dos Tipos bases e Interfaces;
 * Criação de regras específicas para Tipos e Membros;
+* At
 ***
 
 ### Ordem de prioridade:
