@@ -5,12 +5,14 @@ Principais vantagens:
 * Identifica Tipos e Membros já documentados no mesmo arquivo;
 * Recupera documentação dos Tipos bases e Interfaces;
 * Criação de regras específicas para Tipos e Membros;
-* At
+* Atualizar summary existentes:  
+-- Exclui "tags" incorretas (ex: parâmetros inexistentes);
 ***
 
 ### Ordem de prioridade:
 A ordem de prioridade para geração do summary é:
-1. Tipos e Membros que já existem na classe;
-2. Membros presentes na herança/interfaces;
-3. Dicionário;
+1. Manter o summary existente;
+2. Tipos e Membros que já existem na classe;
+3. Membros presentes na herança/interfaces;
+4. Dicionário;
 4. Regras;
