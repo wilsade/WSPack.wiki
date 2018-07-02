@@ -2,9 +2,11 @@
 
 ### Geral
 * **Gerar documentação ao digitar ///**  
-xxx
+Intercepta a digitação de /// e insere o summary conforme definição dos parâmetros.  
+Default: **true**
 * **Local do arquivo de configuração**  
-yyy
+Definir diretório para salvar o arquivo de configuração.  
+Default: **LocalAppData**
 * **Procurar documentação no próprio arquivo**  
 zzz
 * **Procurar documentação nos Tipos 'bases'**  
