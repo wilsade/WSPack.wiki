@@ -11,7 +11,7 @@ Default: **LocalAppData**
 -- Suponha que já exista um parâmetro `CodPessoa` com summary `Código da pessoa` em algum método.  
   Ao documentar qualquer outro membro cujo nome seja `CodPessoa`, automaticamente, será incluído o summary da primeira ocorrência de `CodPessoa`.
 * **Procurar documentação nos Tipos 'bases'**  
-www
+-- Ao gerar summary da classe, verifica na herança e implementações de interface se já existe summary do membro que está sendo documentado. Se já existir, o summary é automaticamente preenchido.
 ***
 ### Gerar summary para Argumentos genéricos
 * **Presentes em Tipos**
