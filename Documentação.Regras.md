@@ -158,3 +158,63 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>Nome completo do tipo que declara o membro com a tag See</td>
 </tr>
 </table>
+3.1. Subgrupo <b>Words</b>. Separação das palavras presentes no nome através de espaços.<br/>
+A separação é feita conforme cada inicial maiúscula.<br/><br/>
+<table style="width:100%">
+<tr>
+  <th>Nome da macro</th>
+  <th>Descrição</th>
+</tr>
+<tr>
+  <td>DeclaringTypeName.All</td>
+  <td>Cada palavra do nome</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.All.LowerCase</td>
+  <td>Cada palavra do nome: inicial minúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.All.FirstUpperCase</td>
+  <td>Cada palavra do nome: primeira palavra com inicial maiúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.All.ExceptFirst</td>
+  <td>Cada palavra do nome a partir da segunda palavra</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.All.ExceptFirstLowerCase</td>
+  <td>Cada palavra do nome a partir da segunda palavra: inicial minúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.First.UpperCase</td>
+  <td>Primeira palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.First.LowerCase</td>
+  <td>Primeira palavra: inicial minúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.Second.UpperCase</td>
+  <td>Segunda palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.Second.LowerCase</td>
+  <td>Segunda palavra: inicial minúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.Last.UpperCase</td>
+  <td>Última palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.Last.LowerCase</td>
+  <td>Última palavra: inicial minúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.BetweenFirstAndLast.UpperCase</td>
+  <td>Entre a primeira e última palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>DeclaringTypeName.BetweenFirstAndLast.LowerCase</td>
+  <td>Entre a primeira e última palavra: inicial minúscula</td>
+</tr>
+</table>
