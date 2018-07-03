@@ -108,4 +108,28 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>ElementName.First.LowerCase</td>
   <td>Primeira palavra: inicial minúscula</td>
 </tr>
+<tr>
+  <td>ElementName.Second.UpperCase</td>
+  <td>Segunda palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>ElementName.Second.LowerCase</td>
+  <td>Segunda palavra: inicial minúscula</td>
+</tr>
+<tr>
+  <td>ElementName.Last.UpperCase</td>
+  <td>Última palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>ElementName.Last.LowerCase</td>
+  <td>Última palavra: inicial minúscula</td>
+</tr>
+<tr>
+  <td>ElementName.BetweenFirstAndLast.UpperCase</td>
+  <td>Entre a primeira e última palavra: inicial maiúscula</td>
+</tr>
+<tr>
+  <td>ElementName.BetweenFirstAndLast.LowerCase</td>
+  <td>Entre a primeira e última palavra: inicial minúscula</td>
+</tr>
 </table>
