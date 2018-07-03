@@ -75,7 +75,7 @@ Segue abaixo os grupos com suas respectivas macros:
 </table>
 2.1. Subgrupo <b>Words</b>. Separação das palavras presentes no nome através de espaços.<br/>
 A separação é feita conforme cada inicial maiúscula.<br/><br/>
-<table>
+<table style="width:100%">
 <tr>
   <th>Nome da macro</th>
   <th>Descrição</th>
