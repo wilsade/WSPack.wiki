@@ -6,7 +6,7 @@ Principais vantagens:
 * Recupera documentação dos Tipos bases e Interfaces;
 * Criação de regras específicas para Tipos e Membros;
 * Atualizar summary existentes:  
--- Exclui "tags" incorretas (ex: parâmetros inexistentes);
+  Exclui "tags" incorretas (ex: parâmetros inexistentes);
 ***
 
 ### Ordem de prioridade:
