@@ -135,8 +135,7 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
 </table>
 <hr/>
 
-3. <b>DeclaringTypeName</b>: Verifica o tipo que declara o membro. Logicamente, este grupo é válido apenas para membros.
-<table>
+3. <b>DeclaringTypeName</b>: Verifica o tipo que declara o membro. Logicamente, este grupo é válido apenas para membros.<table>
 <tr>
   <th>Nome da macro</th>
   <th>Descrição</th>
