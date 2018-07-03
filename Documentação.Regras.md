@@ -73,3 +73,19 @@ Segue abaixo os grupos com suas respectivas macros:
   <td>Nome completo do elemento que está sendo documentado</td>
 </tr>
 </table>
+2.1. Subgrupo <b>Words</b>. Separação das palavras presentes no nome através de espaços.<br/>
+A separação é feita conforme cada inicial maiúscula.
+<table>
+<tr>
+  <th>Nome da macro</th>
+  <th>Descrição</th>
+</tr>
+<tr>
+  <td>ElementName.All</td>
+  <td>Cada palavra do nome</td>
+</tr>
+<tr>
+  <td>ElementName.All.LowerCase</td>
+  <td>Cada palavra do nome: inicial minúscula</td>
+</tr>
+</table>
