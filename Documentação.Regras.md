@@ -20,4 +20,9 @@ Em todas as condições, é possível informar se a regra irá ignorar ou não m
 * Remarks;
 ***
 ### Macros
-Para 
+As macros dividem-se em grupos e subgrupos e podem ser usadas tanto para Tipos ou membros.  
+Segue abaixo os grupos com suas respectivas macros:
+1. Default: Grupo padrão. É válido tanto para Tipos quanto para Membros:
+* End: local onde o cursor irá ficar ao gerar o summary;
+* RuleName: nome da regra;
+2. 
