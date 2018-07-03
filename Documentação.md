@@ -12,7 +12,7 @@ Principais vantagens:
 ### Ordem de prioridade:
 A ordem de prioridade para geração do summary é:
 1. Manter o summary existente;
-2. Tipos e Membros que já existem na classe;
+2. Tipos e Membros que já existem no arquivo;
 3. Membros presentes na herança/interfaces;
 4. Dicionário;
 4. Regras;
