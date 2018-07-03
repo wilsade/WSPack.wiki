@@ -23,6 +23,11 @@ Em todas as condições, é possível informar se a regra irá ignorar ou não m
 As macros dividem-se em grupos e subgrupos e podem ser usadas tanto para Tipos ou membros.  
 Segue abaixo os grupos com suas respectivas macros:
 1. Default: Grupo padrão. É válido tanto para Tipos quanto para Membros:
-* End: local onde o cursor irá ficar ao gerar o summary;
-* RuleName: nome da regra;
+* End: Local onde o cursor irá ficar ao gerar o summary;
+* RuleName: Nome da regra;
+* Environment.UserName: Nome do usuário;
+* Environment.MachineName: Nome da computador;
+* DateTime.Now: Data/Hora;
+* DateTime.Now.ToShortDateString(): Data;
+* DateTime.Now.ToShortTimeString(): Hora;
 2. 
