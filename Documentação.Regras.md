@@ -74,7 +74,7 @@ Segue abaixo os grupos com suas respectivas macros:
 </tr>
 </table>
 2.1. Subgrupo <b>Words</b>. Separação das palavras presentes no nome através de espaços.<br/>
-A separação é feita conforme cada inicial maiúscula.
+A separação é feita conforme cada inicial maiúscula.<br/>
 <table>
 <tr>
   <th>Nome da macro</th>
@@ -87,5 +87,13 @@ A separação é feita conforme cada inicial maiúscula.
 <tr>
   <td>ElementName.All.LowerCase</td>
   <td>Cada palavra do nome: inicial minúscula</td>
+</tr>
+<tr>
+  <td>ElementName.All.FirstUpperCase</td>
+  <td>Cada palavra do nome: primeira palavra com inicial maiúscula</td>
+</tr>
+<tr>
+  <td>ElementName.All.ExceptFirst</td>
+  <td>Cada palavra do nome a partir da segunda palavra</td>
 </tr>
 </table>
