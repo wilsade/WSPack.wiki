@@ -17,9 +17,11 @@ Default: true
 ***
 ### Gerar summary para Argumentos genéricos
 * **Presentes em Tipos**  
-  Ao documentar um Tipo que tenha argumentos genéricos, gerar a tag 'typeram'
+  Ao documentar um Tipo que tenha argumentos genéricos, gerar a tag 'typeram'  
+  Default: true
 * **Presentes em Membros**  
-  Ao documentar um Membro que tenha argumentos genéricos, gerar a tag 'typeram'
+  Ao documentar um Membro que tenha argumentos genéricos, gerar a tag 'typeram'  
+  Default: true
 ***
 ### Summary default
 * **Summary padrão para Membros**
