@@ -10,3 +10,9 @@
 * Regex: defina uma expressão regular;
 
 Em todas as condições, é possível informar se a regra irá ignorar ou não maiúsculas/minúsculas.
+***
+### Geração do summary
+É possível definir macros para geração de:
+* Summary;
+* Valor de Retorno/Value (quando aplicável);
+* Remarks;
