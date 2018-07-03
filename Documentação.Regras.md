@@ -59,5 +59,17 @@ Segue abaixo os grupos com suas respectivas macros:
 </table>
 
 2. **ElementName**: Macros que se aplicam ao nome do elemento. É válido tanto para Tipos quanto para Membros:
-* Element.Name: Nome do elemento que está sendo documentado;
-* Element.FullName: Nome completo do elemento que está sendo documentado;
+<table>
+<tr>
+  <th>Nome da macro</th>
+  <th>Descrição</th>
+</tr>
+<tr>
+  <td>Element.Name</td>
+  <td>Nome do elemento que está sendo documentado</td>
+</tr>
+<tr>
+  <td>Element.FullName</td>
+  <td>Nome completo do elemento que está sendo documentado</td>
+</tr>
+</table>
