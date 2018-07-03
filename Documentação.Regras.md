@@ -23,13 +23,41 @@ Em todas as condições, é possível informar se a regra irá ignorar ou não m
 As macros dividem-se em grupos e subgrupos e podem ser usadas tanto para Tipos ou membros.  
 Segue abaixo os grupos com suas respectivas macros:
 1. **Default**: Grupo padrão. É válido tanto para Tipos quanto para Membros:
-* End: Local onde o cursor irá ficar ao gerar o summary;
-* RuleName: Nome da regra;
-* Environment.UserName: Nome do usuário;
-* Environment.MachineName: Nome da computador;
-* DateTime.Now: Data/Hora;
-* DateTime.Now.ToShortDateString(): Data;
-* DateTime.Now.ToShortTimeString(): Hora;
+<table>
+<tr>
+  <th>Nome</th>
+  <th>Descrição</th>
+</tr>
+<tr>
+  <td>End</td>
+  <td>Local onde o cursor irá ficar ao gerar o summary</td>
+</tr>
+<tr>
+  <td>RuleName</td>
+  <td>Nome da regra</td>
+</tr>
+<tr>
+  <td>Environment.UserName</td>
+  <td>Nome do usuário</td>
+</tr>
+<tr>
+  <td>Environment.MachineName</td>
+  <td>Nome do computador</td>
+</tr>
+<tr>
+  <td>DateTime.Now</td>
+  <td>Data/Hora</td>
+</tr>
+<tr>
+  <td>DateTime.Now.ToShortDateString()</td>
+  <td>Data</td>
+</tr>
+<tr>
+  <td>DateTime.Now.ToShortTimeString()</td>
+  <td>Hora</td>
+</tr>
+</table>
+
 2. **ElementName**: Macros que se aplicam ao nome do elemento. É válido tanto para Tipos quanto para Membros:
 * Element.Name: Nome do elemento que está sendo documentado;
 * Element.FullName: Nome completo do elemento que está sendo documentado;
