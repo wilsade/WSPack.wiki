@@ -8,16 +8,18 @@ Default: true
 Definir diretório para salvar o arquivo de configuração.  
 Default: LocalAppData
 * **Procurar documentação no próprio arquivo**  
--- Suponha que já exista um parâmetro `CodPessoa` com summary `Código da pessoa` em algum método.  
-  Ao documentar qualquer outro membro cujo nome seja `CodPessoa`, automaticamente, será incluído o summary da primeira ocorrência de `CodPessoa`.  
+ Suponha que já exista um parâmetro `CodPessoa` com summary `Código da pessoa` em algum método.  
+ Ao documentar qualquer outro membro cujo nome seja `CodPessoa`, automaticamente, será incluído o summary da primeira ocorrência de `CodPessoa`.  
 Default: true
 * **Procurar documentação nos Tipos 'bases'**  
--- Ao gerar summary da classe, verifica na herança e implementações de interface se já existe summary do membro que está sendo documentado. Se já existir, o summary é automaticamente preenchido.  
+ Ao gerar summary da classe, verifica na herança e implementações de interface se já existe summary do membro que está sendo documentado. Se já existir, o summary é automaticamente preenchido.  
 Default: true
 ***
 ### Gerar summary para Argumentos genéricos
-* **Presentes em Tipos**
-* **Presentes em Membros**
+* **Presentes em Tipos**  
+  Ao documentar um Tipo que tenha argumentos genéricos, gerar a tag 'typeram'
+* **Presentes em Membros**  
+  Ao documentar um Membro que tenha argumentos genéricos, gerar a tag 'typeram'
 ***
 ### Summary default
 * **Summary padrão para Membros**
