@@ -23,6 +23,8 @@ Default: true
   Ao documentar um Membro que tenha argumentos genéricos, gerar a tag 'typeram'  
   Default: true
 ***
-### Summary default
+### Summary default  
+  Definição de macros a serem utilizadas para documentação de Tipos ou Membros, caso nenhuma regra seja encontrada.  
+  Default: `$(Element.Name)`
 * **Summary padrão para Membros**
 * **Summary padrão para Tipos**
