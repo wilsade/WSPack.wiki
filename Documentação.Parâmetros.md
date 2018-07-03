@@ -24,7 +24,7 @@ Default: true
   Default: true
 ***
 ### Summary default  
-  Definição de macros a serem utilizadas para documentação de Tipos ou Membros, caso nenhuma regra seja encontrada.  
+  Caso nenhuma regra seja encontrada, definina macros a serem utilizadas para documentação de Tipos ou Membros.  
   Default: `$(Element.Name)`
 * **Summary padrão para Membros**
 * **Summary padrão para Tipos**
