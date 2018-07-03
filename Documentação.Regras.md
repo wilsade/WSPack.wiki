@@ -133,3 +133,28 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>Entre a primeira e última palavra: inicial minúscula</td>
 </tr>
 </table>
+<hr/>
+
+3. <b>DeclaringTypeName</b>: Verifica o tipo que declara o membro. Logicamente, este grupo é válido apenas para membros.
+<table>
+<tr>
+  <th>Nome da macro</th>
+  <th>Descrição</th>
+</tr>
+<tr>
+  <td>DeclaringType.Name</td>
+  <td>Nome do tipo que declara o membro</td>
+</tr>
+<tr>
+  <td>DeclaringType.Name.See</td>
+  <td>Nome do tipo que declara o membro com a tag See</td>
+</tr>
+<tr>
+  <td>DeclaringType.FullName</td>
+  <td>Nome completo do tipo que declara o membro</td>
+</tr>
+<tr>
+  <td>DeclaringType.FullName.See</td>
+  <td>Nome completo do tipo que declara o membro com a tag See</td>
+</tr>
+</table>
