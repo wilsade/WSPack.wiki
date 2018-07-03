@@ -25,7 +25,7 @@ Segue abaixo os grupos com suas respectivas macros:
 1. **Default**: Grupo padrão. É válido tanto para Tipos quanto para Membros:
 <table>
 <tr>
-  <th>Nome</th>
+  <th>Nome da macro</th>
   <th>Descrição</th>
 </tr>
 <tr>
