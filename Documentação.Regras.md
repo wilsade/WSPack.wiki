@@ -244,3 +244,5 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
 </tr>
 </table>
 <hr/>
+<h3>Exemplos</h3>
+![teste](https://dicasdeprogramacao.com.br/images/o-que-e-um-banco-de-dados/banco-de-dados.png)
