@@ -242,3 +242,6 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>TypeFullName.See</td>
   <td>Nome completo do tipo com a tag see</td>
 </tr>
+</table>
+<hr/>
+<h3>Exemplos</h3>
