@@ -133,7 +133,7 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>Entre a primeira e última palavra: inicial minúscula</td>
 </tr>
 </table>
-<hr/>
+<br/>
 
 3. <b>DeclaringTypeName</b>: Verifica o tipo que declara o membro. Logicamente, este grupo é válido apenas para membros.<br/>
 <table style="width:100%">
@@ -218,3 +218,27 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>Entre a primeira e última palavra: inicial minúscula</td>
 </tr>
 </table>
+<br/>
+4. <b>ElementType</b>: Informações sobre o Tipo do elemento (ex: int, string, bool). Válido apenas para Membros.
+<br/>
+<table>
+<tr>
+  <th>Nome da macro</th>
+  <th>Descrição</th>
+</tr>
+<tr>
+  <td>TypeName</td>
+  <td>Nome do tipo</td>
+</tr>
+<tr>
+  <td>TypeName.See</td>
+  <td>Nome do tipo com a tag see</td>
+</tr>
+<tr>
+  <td>TypeFullName</td>
+  <td>Nome completo do tipo</td>
+</tr>
+<tr>
+  <td>TypeFullName.See</td>
+  <td>Nome completo do tipo com a tag see</td>
+</tr>
