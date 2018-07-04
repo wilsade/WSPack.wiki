@@ -244,4 +244,3 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
 </tr>
 </table>
 <hr/>
-<h3>Exemplos</h3>
