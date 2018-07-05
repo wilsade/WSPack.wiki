@@ -243,9 +243,3 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>Nome completo do tipo com a tag see</td>
 </tr>
 </table>
-<hr/>
-<h3>Exemplos</h3>
-<p><b>Propriedades</b> booleanas</p>
-<img src="https://i.imgur.com/JdNYvbh.png">
-<img src="https://i.imgur.com/o2Sigt9.gif">
-<hr/>
