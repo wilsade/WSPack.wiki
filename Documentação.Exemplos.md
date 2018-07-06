@@ -27,6 +27,19 @@
 
   <hr/>
   <div>
+    <h2>Atualização de summary</h2>
+    <p>Ao documentar um Tipo/Membro que já possui summary:
+      <ul>
+        <li>Mantém o summary já definido;</li>
+        <li>Remove parâmetros inexistentes;</li>
+        <li>Insere os novos parâmetros;</li>
+      </ul>
+    </p>
+    <img src="https://i.imgur.com/3cvxkCX.gif"/>
+  </div>
+
+  <hr/>
+  <div>
     <h2>Dicionário</h2>
     <img src="https://i.imgur.com/XB5qyVM.png"/>
     <img src="https://i.imgur.com/Bctr08p.gif"/>
@@ -70,6 +83,23 @@
     <h2>Retornam alguma classe de "log"</h2>
     <img src="https://i.imgur.com/OQJZP77.png"/>
     <img src="https://i.imgur.com/HBvbLNo.gif"/>
+  </div>
+
+  <hr/>
+  <div>
+    <h2>Prioridade das regras</h2>
+    <p>Considere a seguinte regra já criada:
+      <ul>Válida para qualquer membro;</ul>
+      <ul>Começando com "Is"</ul>
+      <ul>Definção do summary personalizado;</ul>
+    </p>
+    <img src="https://i.imgur.com/U8ry1lN.png"/>
+    <p>Note que o summary é gerado conforme o esperado:</p>
+    <img src="https://i.imgur.com/1CQlHQW.gif"/>
+    <p>Ao criar uma regra com maior prioridade:</p>
+    <img src="https://i.imgur.com/Y6Yxn6n.png"/>
+    <p>A geração do summary pode acontecer de maneira inesperada:</p>
+    <img src="https://i.imgur.com/bRC2UTx.gif"/>
   </div>
 </body>
 
