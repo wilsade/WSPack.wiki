@@ -14,9 +14,24 @@
     <img src="https://i.imgur.com/25tVLt5.png"/>
     <p>Cada palavra presente na string será separada, conforme inicial maiúscula.</p>
     <img src="https://i.imgur.com/UzpqupU.gif"/>
-    <p>Definição de abreviações</p>
+    <h3>Definição de abreviações</h3>
     <img src="https://i.imgur.com/h9kFXEE.png"/>
     <img src="https://i.imgur.com/gTfR6Ak.gif"/>
+  </div>
+
+  <hr/>
+  <div>
+    <h2>Começa com <b>Is</b></h2>
+    <img src="https://i.imgur.com/rJTakMc.png"/>
+    <p>O summary será preenchido buscando informações do membro e do tipo.</p>
+    <img src="https://i.imgur.com/YDdTvgh.gif"/>
+  </div>
+
+  <hr/>
+  <div>
+    <h2>Métodos construtores</h2>
+    <img src="https://i.imgur.com/JAEOs77.png"/>
+    <img src="https://i.imgur.com/1vkZ1Tw.gif"/>
   </div>
 </body>
 
