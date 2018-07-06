@@ -4,7 +4,7 @@ Principais vantagens:
 
 * Identifica Tipos e Membros já documentados no mesmo arquivo;
 * Recupera documentação dos Tipos bases e Interfaces;
-* Criação de regras específicas para Tipos e Membros;
+* Criação de [regras](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Regras) específicas para Tipos e Membros;
 * Atualizar summary existentes:  
   Exclui "tags" incorretas (ex: parâmetros inexistentes);
 ***
