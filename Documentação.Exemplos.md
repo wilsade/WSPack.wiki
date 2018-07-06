@@ -10,6 +10,23 @@
 
   <hr/>
   <div>
+    <h2>Procurar documentação no mesmo aquivo</h2>
+    <img src="https://i.imgur.com/bbba5c6.png"/>
+    <p>Ao documentar qualquer Tipo ou Membro, busca por summary no mesmo arquivo por Tipo/Membro que tenha o mesmo nome do elemento que está sendo documentado.</p>
+    <img src="https://i.imgur.com/uIIipps.gif"/>
+  </div>
+
+  <hr/>
+  <div>
+    <h2>Procurar documentação em classes Bases / Interfaces</h2>
+    <p>Considere a classe Conta definida no arquivo Conta.cs</p>
+    <img src="https://i.imgur.com/4CmSbZF.png"/>
+    <p>Geração de documentação da classe filha ContaCorrente definida no arquivo ContaCorrente.cs</p>
+    <img src="https://i.imgur.com/9RFYrh9.gif"/>
+  </div>
+
+  <hr/>
+  <div>
     <h2>Dicionário</h2>
     <img src="https://i.imgur.com/XB5qyVM.png"/>
     <img src="https://i.imgur.com/Bctr08p.gif"/>
