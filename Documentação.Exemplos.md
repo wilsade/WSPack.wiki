@@ -33,6 +33,13 @@
     <img src="https://i.imgur.com/JAEOs77.png"/>
     <img src="https://i.imgur.com/1vkZ1Tw.gif"/>
   </div>
+
+  <hr/>
+  <div>
+    <h2>Métodos com começam com <b>Get</b></h2>
+    <img src="https://i.imgur.com/fulTM9F.png"/>
+    <img src="https://i.imgur.com/4BM8d4e.gif"/>
+  </div>
 </body>
 
 </html>
