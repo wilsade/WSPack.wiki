@@ -89,10 +89,11 @@
   <div>
     <h2>Prioridade das regras</h2>
     <p>Considere a seguinte regra já criada:
-      <ul>Válida para qualquer membro;</ul>
-      <ul>Começando com "Is"</ul>
-      <ul>Definção do summary personalizado;</ul>
-    </p>
+<ul>
+        <li>Válida para qualquer membro;</li>
+        <li>Começando com "Is"</li>
+        <li>Definção do summary personalizado;</li>
+      </ul>    </p>
     <img src="https://i.imgur.com/U8ry1lN.png"/>
     <p>Note que o summary é gerado conforme o esperado:</p>
     <img src="https://i.imgur.com/1CQlHQW.gif"/>
