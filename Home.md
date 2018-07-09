@@ -6,4 +6,4 @@ Dentre elas, destacam-se:
 * Métricas;
 * Favoritos do TFS;
 * [Documentação](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o) (geração de summary);
-* Geração de Resource string;
+* [Geração de Resource string;](https://github.com/wilsade/WSPack/wiki/GeracaoResource);
