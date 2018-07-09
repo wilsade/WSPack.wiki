@@ -15,7 +15,11 @@
         
         <P>A tela para geração possui as seguintes funcionalidades:</P>
         <ul>
-            <li>Carrega os arquivos de resource presentes <b>no projeto</b>;</li>
+            <li>Carrega os arquivos de resource presentes <b>no projeto</b>:</li>
+              <ul>
+                  <li>Se existir mais do que um, o que tiver o nome "Properties.Resources" será selecionado como padrão;</li>
+                  <li>Caso outro seja escolhido, ao abrir a tela novamente, este outro será selecionado;</li>
+              </ul>
             <li>Uso de um prefixo para geração do nome da string:</li>
             <ul>
                 <li>O prefixo será montado utilizando a letra "S" seguido dos 3 primeiros caracteres do nome da solution;</li>
