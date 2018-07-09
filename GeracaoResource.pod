@@ -7,7 +7,7 @@
             <li>Posicionnado o cursor dentro de uma string</li>
         </ol>
         
-        <p>O item de menu para a geração deestá disponível:</p>
+        <p>O item de menu para a geração está disponível:</p>
         <ul>
             <li>No menu de contexto WSPack;</li>
             <li>No grupo Refactor do Visual Studio;</li>
