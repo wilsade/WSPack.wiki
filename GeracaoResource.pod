@@ -34,7 +34,10 @@
         <hr/>
         <h2>Exemplos</h2>
         <h3>Utilização básica</h3>
-        <img src="https://i.imgur.com/kkZYn0I.gif"/>
+        <img width="75%" src="https://i.imgur.com/kkZYn0I.gif"/>
+
+        <h3>Usando resource existente</h3>
+        <img width="75%" src="https://i.imgur.com/vDjjIEY.gif"/>
 
     </body>
 </html>
