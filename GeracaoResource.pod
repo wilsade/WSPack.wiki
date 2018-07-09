@@ -1,0 +1,40 @@
+<html>
+    <body>
+        <h2>Geração de string de recurso</h2>
+        <p>É possível gerar string de recurso de duas maneiras:</p>
+        <ol>
+            <li>Selecionando um texto;</li>
+            <li>Posicionnado o cursor dentro de uma string</li>
+        </ol>
+        
+        <p>O item de menu para a geração deestá disponível:</p>
+        <ul>
+            <li>No menu de contexto WSPack;</li>
+            <li>No grupo Refactor do Visual Studio;</li>
+        </ul>
+        
+        <P>A tela para geração possui as seguintes funcionalidades:</P>
+        <ul>
+            <li>Carrega os arquivos de resource presentes <b>no projeto</b>;</li>
+            <li>Uso de um prefixo para geração do nome da string:</li>
+            <ul>
+                <li>O prefixo será montado utilizando a letra "S" seguido dos 3 primeiros caracteres do nome da solution;</li>
+                <li>O prefixo pode ser alterado conforme a necessidade;</li>
+                <li>Na próxima vez que a tela for chamada, o último prefixo utilizado naquela solution será preenchido automaticamente;</li>
+            </ul>
+            <li>Sugestão do nome da string conforme texto:</li>
+            <ul>
+                <li>O nome será composto das 6 primeiras palavras com 3 letras ou mais, já excluindo os caracteres inválidos;</li>
+            </ul>
+            <li>Listagem e pesquisa das strings de recursos já cadastradas;</li>            
+            <li>Utilizar uma string de recurso já cadastrada;</li>
+            <li>Check Out do arquivo de resources vinculado ao Controle de fontes;</li>
+        </ul>
+
+        <hr/>
+        <h2>Exemplos</h2>
+        <h3>Utilização básica</h3>
+        <img src="https://i.imgur.com/kkZYn0I.gif"/>
+
+    </body>
+</html>
