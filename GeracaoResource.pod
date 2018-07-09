@@ -39,5 +39,10 @@
         <h3>Usando resource existente</h3>
         <img width="75%" src="https://i.imgur.com/vDjjIEY.gif"/>
 
+        <h3>Tentar adicionar resource existente</h3>
+        <img width="75%" src="https://i.imgur.com/WJ6g7DX.gif"/>
+
+        <h3>Selecionan texto com quebra de linha</h3>
+        <img width="75%" src="https://i.imgur.com/0jPbXpI.gif"/>
     </body>
 </html>
