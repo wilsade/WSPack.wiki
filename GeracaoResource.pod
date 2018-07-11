@@ -4,7 +4,7 @@
         <p>É possível gerar string de recurso de duas maneiras:</p>
         <ol>
             <li>Selecionando um texto;</li>
-            <li>Posicionnado o cursor dentro de uma string</li>
+            <li>Posicionando o cursor dentro de uma string</li>
         </ol>
         
         <p>O item de menu para a geração está disponível:</p>
