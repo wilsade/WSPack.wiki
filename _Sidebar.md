@@ -6,3 +6,4 @@
   * [Regras](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Regras)
   * [Criar regras](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.CriarRegras)
   * [Exemplos](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Exemplos)
+* [Geração de resource](https://github.com/wilsade/WSPack/wiki/GeracaoResource)
