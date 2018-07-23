@@ -5,3 +5,4 @@
   * [Abreviações](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Abrevia%C3%A7%C3%B5es)
   * [Regras](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Regras)
   * [Criar regras](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.CriarRegras)
+  * [Exemplos](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Exemplos)
