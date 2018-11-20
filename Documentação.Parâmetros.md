@@ -1,6 +1,9 @@
 ## Definição dos parâmetros para documentação
 
 ### Geral
+* **Exibir aviso ao documentar um elemento**  
+Ao documentar um Tipo ou Membro, exibir informações no painel Output do "WSPack" sobre qual regra foi responsável pela documentação.
+
 * **Gerar documentação ao digitar ///**  
 Intercepta a digitação de /// e insere o summary conforme definição dos parâmetros.  
 Default: true
