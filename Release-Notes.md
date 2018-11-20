@@ -4,3 +4,6 @@
 * Melhoria na performance ao verificar documentação no mesmo arquivo;
 * Correção de exceção ao gerar documentação ([#13](https://github.com/wilsade/WSPack/issues/13));
 * Correção de documentação de construtor logo após definição da classe ([#10](https://github.com/wilsade/WSPack/issues/10));
+* Outras pequenas correções no módulo de documentação;
+* Melhoria no "GET and OpenProject" no menu de contexto de Projetos da Startpage;
+* Na Busca de Changeset, ao acessar via menu, verificar se a última pesquisa foi por changeset e já preencher a opção;
