@@ -2,3 +2,4 @@
 
 * Ao documentar um Tipo, não verificar por Tipos no mesmo arquivo;
 * Melhoria na performance ao verificar documentação no mesmo arquivo;
+* Correção de exceção ao gerar documentação ([#13](https://github.com/wilsade/WSPack/issues/13));
