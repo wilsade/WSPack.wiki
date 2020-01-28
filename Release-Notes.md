@@ -1,3 +1,6 @@
+3.0.0.27
+* Ajuste na leitura de marcadores quando a solution é aberta na primeira vez;
+
 3.x
 * Compatibilização para Visual Studio 2019
 
