@@ -1,3 +1,6 @@
+3.0.0.29
+* Opção para localizar um item a partir da janela do Solution Explorer;
+
 3.0.0.27
 * Ajuste na leitura de marcadores quando a solution é aberta na primeira vez;
 
