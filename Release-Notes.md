@@ -1,3 +1,10 @@
+3.0.1.10
+* Otimização da pesquisa de item no Solution Explorer;
+* Opção para localizar um item no Source Control Explorer;
+* Nova métrica: complexidade cognitiva;
+* Ajuste na funcionalidade de Template com informações do Checkin;
+* Opção para definir um diretório padrão no grupo de projetos da Página inicial;
+
 3.0.0.29
 * Opção para localizar um item a partir da janela do Solution Explorer;
 
