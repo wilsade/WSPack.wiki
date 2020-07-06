@@ -1,3 +1,13 @@
+3.0.2.X
+* Opção para fazer merge a partir do [History de um Changeset](https://github.com/wilsade/WSPack/issues/16);
+* Otimização na busca e [uso de Resources existentes](https://github.com/wilsade/WSPack/issues/17) na Geração de resources;
+* Tela para definir parâmetros de linha de comando do projeto;
+* Tela para abrir uma Solution / Projeto previamente cadastrado na Página inicial;
+* Inclusão de botão "Propriedades do projeto" na Toolbar;
+* Ícone para o comando "Abrir o prompt de comando";
+* Otimização da tela de Busca de itens no Source Control Explorer;
+* Otimização do CSharpParser: extração de métodos e indicadores de fim de bloco;
+
 3.0.1.10
 * Otimização da pesquisa de item no Solution Explorer;
 * Opção para localizar um item no Source Control Explorer;
