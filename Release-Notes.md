@@ -7,6 +7,8 @@
 * Ícone para o comando "Abrir o prompt de comando";
 * Otimização da tela de Busca de itens no Source Control Explorer;
 * Otimização do CSharpParser: extração de métodos e indicadores de fim de bloco;
+* 3.0.2.28:
+  * https://github.com/wilsade/WSPack/issues/18;
 
 3.0.1.10
 * Otimização da pesquisa de item no Solution Explorer;
