@@ -5,7 +5,7 @@ Os parâmetros do WSPack podem ser acessados via:
   * Tools | Options | WSPack;
 
 ### Os parâmetros dividem-se nos seguintes grupos:
-* **Geral**:
+* [**Geral**](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros:-Geral):
   * Configurações simples que não comprometem a experiência visual (UX) do usuário na IDE do Visual Studio;
 * **Componentes**:
   * Componentes visuais que modificam a IDE do Visual Studio;
