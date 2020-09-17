@@ -1,5 +1,5 @@
 ## Editor
-### Forçar codificação UTF8 do documento ao salvar
+### Forçar codificação UTF-8 do documento ao salvar
 Ao salvar um documento, é possível forçar a codificação (_Encoding_) para **UTF-8 (Bom)**.
 * Habilitar: Habilita o recurso;
   * Valor default: **false**;
