@@ -1,3 +1,6 @@
+3.0.1.1
+* Opção para [Forçar codificação UTF8 do documento ao salvar](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros:-Geral);
+
 3.0.2.X
 * Opção para fazer merge a partir do [History de um Changeset](https://github.com/wilsade/WSPack/issues/16);
 * Otimização na busca e [uso de Resources existentes](https://github.com/wilsade/WSPack/issues/17) na Geração de resources;
