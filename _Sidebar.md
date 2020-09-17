@@ -1,4 +1,5 @@
 * [Home](https://github.com/wilsade/WSPack/wiki)
+* [Parâmetros](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros)
 * [Geração de summary](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o)
   * [Parâmetros](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Par%C3%A2metros)
   * [Dicionário](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o.Dicion%C3%A1rio)
