@@ -4,4 +4,5 @@ Ao salvar um documento, é possível forçar a codificação (_Encoding_) para *
 * Habilitar: Habilita o recurso;
   * Valor default: **false**;
 * Extensões válidas: apenas arquivos com estas extensões terão sua codificação alterada. Separe as extensões por ; (ponto e vírgula).
-  * Exemplo: `cs; xml`
+  * Exemplo: `cs; xml`;
+  * Se configurada extensão `java`, a codificação será UTF-8 (**sem** Bom);
