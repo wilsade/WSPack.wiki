@@ -1,4 +1,4 @@
-3.0.1.X
+3.0.3.1
 * Opção para [Forçar codificação UTF-8 do documento ao salvar](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros:-Geral);
 
 3.0.2.X
