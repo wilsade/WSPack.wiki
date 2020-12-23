@@ -101,6 +101,10 @@ A separação é feita conforme cada inicial maiúscula.<br/><br/>
   <td>Cada palavra do nome a partir da segunda palavra: inicial minúscula</td>
 </tr>
 <tr>
+  <td>ElementName.All.ExceptLast</td>
+  <td>Cada palavra do nome excetuando a última</td>
+</tr>
+<tr>
   <td>ElementName.First.UpperCase</td>
   <td>Primeira palavra: inicial maiúscula</td>
 </tr>
