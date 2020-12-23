@@ -1,5 +1,5 @@
 3.0.4.x
-* Documentação
+* [Documentação](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o)
   * Criação de macro: Words (All.ExceptLast);
   * Identificar membros cujo nome começa com @ (arroba);
   * Identificar qual regra documentou parâmetro do método;
