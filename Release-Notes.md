@@ -1,3 +1,11 @@
+3.0.4.x
+* Documentação
+  * Criação de macro: Words (All.ExceptLast);
+  * Identificar membros cujo nome começa com @ (arroba);
+  * Identificar qual regra documentou parâmetro do método;
+* Mudança no atalho para 'Abrir Solution / Projeto' da página inicial;
+* Melhoria na tela de 'Localizar um item' no Source Control Explorer;
+
 3.0.3.X
 * Opção para [Forçar codificação UTF-8 do documento ao salvar](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros:-Geral);
 
