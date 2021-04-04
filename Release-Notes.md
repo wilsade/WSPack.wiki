@@ -1,3 +1,8 @@
+3.0.5.x
+* Opções para reiniciar o VS (normal e Adm);
+* Ajuste ao documentar classe com tipo genérico;
+* Ajuste ao excluir um projeto da Página inicial;
+
 3.0.4.x
 * [Documentação](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o)
   * Criação de macro: Words (All.ExceptLast);
