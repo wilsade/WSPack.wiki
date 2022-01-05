@@ -1,19 +1,22 @@
 ## Alterações no registro
-* **Desabilitar visualização de membros no Solution Explorer**: desativa as setinhas **(>)** que exibem os membros da classe;
+* **Desabilitar visualização de membros no Solution Explorer**: Desativa as setinhas **(>)** que exibem os membros da classe;
   * Valor default: **false**;
 
 ## Editor
-* **Editor de texto**: informe o editor de texto que será usado nos comandos do WSPack;
+* **Editor de texto**: Informe o editor de texto que será usado nos comandos do WSPack;
 #### Forçar codificação UTF-8 do documento ao salvar
 Ao salvar um documento, é possível forçar a codificação (_Encoding_) para **UTF-8 (Bom)**.
 * **Habilitar**: Habilita o recurso;
   * Valor default: **false**;
-* **Extensões válidas**: apenas arquivos com estas extensões terão sua codificação alterada. Separe as extensões por ; (ponto e vírgula).
+* **Extensões válidas**: Apenas arquivos com estas extensões terão sua codificação alterada. Separe as extensões por ; (ponto e vírgula).
   * Exemplo: `cs; xml`;
   * Se configurada extensão `java`, a codificação será UTF-8 (**sem** Bom);
 #### Formatação do documento ao salvar
 Ao salvar um documento, é possível disparar automaticamente o comando **Format Document** do Visual Studio.
 * **Habilitar**: Habilita o recurso;
   * Valor default: **false**;
-* **Extensões válidas**: apenas arquivos com estas extensões serão formatados. Separe as extensões por ; (ponto e vírgula).
+* **Extensões válidas**: Apenas arquivos com estas extensões serão formatados. Separe as extensões por ; (ponto e vírgula).
   * Exemplo: `cs; xml`;
+
+## Outros
+* **Arquivos de configuração**: Informe o caminho onde serão salvos os arquivos de configuração gerados pelo WSPack;
