@@ -13,3 +13,4 @@ Os parâmetros do WSPack podem ser acessados via:
   * Módulo completo de documentação para geração de _summary_;
 * **Template de CheckIn**:
   * Código gerado no painel "WSPack" da janela Output do Visual Studio;
+  * Também disponível após utilizar a **Busca por Changesets**;
