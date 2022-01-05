@@ -20,3 +20,7 @@ Ao salvar um documento, é possível disparar automaticamente o comando **Format
 
 ## Outros
 * **Arquivos de configuração**: Informe o caminho onde serão salvos os arquivos de configuração gerados pelo WSPack;
+
+## Página inicial
+* **Exibir / Esconder automaticamente**: Exibir / Esconder a página inicial do WSPack ao Fechar / Abrir uma Solution;
+  * Valor default: **false**;
