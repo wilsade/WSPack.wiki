@@ -25,7 +25,7 @@ Ao salvar um documento, é possível disparar automaticamente o comando **Format
 * **Exibir / Esconder automaticamente**: Exibir / Esconder a página inicial do WSPack ao Fechar / Abrir uma Solution;
   * Valor default: **false**;
 
-## TFS (Team Foundation Explorer)
+## TFS (Team Foundation Server)
 * **Abrir tela de merge após Check-in**: Exibe uma janela do **WSPack** para auxiliar no merge:
   * Esta tela já trás selecionado automaticamente o número do Changeset cujo check-in acabou de ser realizado;
   * Também disponível após utilizar a **Busca por Changesets**;
