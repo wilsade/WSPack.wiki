@@ -1,3 +1,7 @@
+3.0.6.8
+* Otimização na funcionalidade **Localizar no TFS**;
+* Opção para criação de um [Menu para o Source Control Explorer](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros:-Geral);
+
 3.0.5.x
 * Opções para reiniciar o VS (normal e Adm);
 * Ajuste ao documentar classe com tipo genérico;
