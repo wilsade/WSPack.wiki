@@ -30,3 +30,6 @@ Ao salvar um documento, é possível disparar automaticamente o comando **Format
   * Esta tela já trás selecionado automaticamente o número do Changeset cujo check-in acabou de ser realizado;
   * Também disponível após utilizar a **Busca por Changesets**;
   * Este recurso não funciona caso o projeto do TFS esteja configurado para utilizar o **Gated Check-in**;
+  * Valor default: **false**;
+* **Usar menu na Barra de ferramentas do Source Control Explorer**: A fim de condensar os botões da **Barra de ferramentas** do Source Control Explorer, é possível criar um menu para agrupar boa parte desses botões;
+  * Valor default: **false**; 
