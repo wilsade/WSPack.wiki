@@ -1,4 +1,9 @@
 3.0.6.8
+* Criação de botões de **navegação** no Source Control Explorer para:
+  * Ir para o item anterior;
+  * Ir para o próximo item;
+  * Ir para um nível acima;
+  * Ir para a Solution / Projeto na pasta selecionada;
 * Otimização na funcionalidade **Localizar no TFS**;
 * Opção para criação de um [Menu para o Source Control Explorer](https://github.com/wilsade/WSPack/wiki/Par%C3%A2metros:-Geral);
 
