@@ -1,3 +1,6 @@
+3.0.7.1
+* Criação de Menu para Impressão das variáveis de ambiente;
+
 3.0.6.8
 * Criação de botões de **navegação** no Source Control Explorer para:
   * Ir para o item anterior;
