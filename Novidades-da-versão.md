@@ -1,3 +1,8 @@
+3.0.8.5
+* Na barra de ferramentas do WSPack, os botões referentes ao Controle de fontes (Source Control) serão contextuais conforme o tipo:
+  * **TFS**: Source Control Explorer, Undo, Show History, Compare, CheckIn;
+  * **GIT**: Repositório, Undo, Show History, Compare with Unmodified, Commit/Stash, Git Changes;
+
 3.0.7.1
 * Criação de Menu para Impressão das variáveis de ambiente;
 * Menus para exibição de Logs de Atividade e Diagnóstico;
