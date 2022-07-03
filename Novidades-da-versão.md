@@ -4,6 +4,9 @@
   * **GIT**: Repositório, Undo, Show History, Compare with Unmodified, Commit/Stash, Git Changes;
 * Adicionado botão para **Alterar entre os Plugins de Controle de Fonte**: TFS ou GIT;
 * Funcionalidades do TFS estarão desativadas se o Controle de Fonte for GIT;
+* Criação de parâmetros para GIT:
+  * Fazer Pull ao abrir uma solution;
+  * Exibir um botão de Pull na Barra de Ferramentas do Solution Explorer;
 
 3.0.7.1
 * Criação de Menu para Impressão das variáveis de ambiente;
