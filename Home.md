@@ -8,4 +8,5 @@ Dentre elas, destacam-se:
 * [Documentação](https://github.com/wilsade/WSPack/wiki/Documenta%C3%A7%C3%A3o) (geração de summary);
 * [Geração de Resource string;](https://github.com/wilsade/WSPack/wiki/GeracaoResource);
 
+Acesse o menu ao lado para acessar os tópicos.
 Clique [aqui](https://github.com/wilsade/WSPack/wiki/Release-Notes) para acessar as novidades da versão.
