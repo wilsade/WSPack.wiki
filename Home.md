@@ -9,4 +9,5 @@ Dentre elas, destacam-se:
 * [Geração de Resource string;](https://github.com/wilsade/WSPack/wiki/GeracaoResource);
 
 Acesse o menu ao lado para acessar os tópicos.
+
 Clique [aqui](https://github.com/wilsade/WSPack/wiki/Release-Notes) para acessar as novidades da versão.
