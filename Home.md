@@ -10,4 +10,4 @@ Dentre elas, destacam-se:
 
 Acesse o menu ao lado para acessar os tópicos.
 
-Clique [aqui](https://github.com/wilsade/WSPack/wiki/Release-Notes) para acessar as novidades da versão.
+Clique [aqui](https://github.com/wilsade/WSPack/wiki/Novidades-da-vers%C3%A3o) para acessar as novidades da versão.
