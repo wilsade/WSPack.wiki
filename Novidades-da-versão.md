@@ -7,6 +7,7 @@
 * Criação de parâmetros para GIT:
   * Fazer Pull ao abrir uma solution;
   * Exibir um botão de Pull na Barra de Ferramentas do Solution Explorer;
+* Opção para escolher o Controle de fonte ao iniciar o Visual Studio;
 
 3.0.7.1
 * Criação de Menu para Impressão das variáveis de ambiente;
