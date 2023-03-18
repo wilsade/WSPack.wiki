@@ -1,3 +1,6 @@
+4.0.0.13
+* Disponibilização para Visual Studio 2022;
+
 3.0.8.x
 * Na barra de ferramentas do WSPack, os botões referentes ao Controle de fontes (Source Control) serão contextuais conforme o tipo:
   * **TFS**: Source Control Explorer, Undo, Show History, Compare, CheckIn;
