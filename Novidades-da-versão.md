@@ -1,3 +1,6 @@
+4.0.0.14
+* Prevenir que a inicialização do WSPack mude o Controle de fontes para TFS;
+
 4.0.0.13
 * Disponibilização para Visual Studio 2022;
 
