@@ -1,6 +1,6 @@
 4.0.0.19
 * Prevenir que a inicialização do WSPack mude o Controle de fontes para TFS;
-* Implementação da StartPage
+* Implementação da StartPage;
 
 4.0.0.13
 * Disponibilização para Visual Studio 2022;
