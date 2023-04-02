@@ -1,4 +1,4 @@
-4.0.0.19
+4.0.0.20
 * Prevenir que a inicialização do WSPack mude o Controle de fontes para TFS;
 * Implementação da StartPage;
 
