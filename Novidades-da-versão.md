@@ -1,3 +1,7 @@
+4.0.0.21
+* Janela de Marcadores;
+* Snippets;
+
 4.0.0.20
 * Prevenir que a inicialização do WSPack mude o Controle de fontes para TFS;
 * Implementação da StartPage;
