@@ -1,3 +1,6 @@
+4.0.1.1 (_spoiler_)
+* Poder incluir uma pasta na lista de projetos da StartPage;
+
 4.0.0.21
 * Janela de Marcadores;
 * Snippets;
