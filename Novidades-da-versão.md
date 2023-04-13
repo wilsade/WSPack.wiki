@@ -1,4 +1,4 @@
-4.0.1.1 (_spoiler_)
+4.0.1.1
 * Ajuste no CheckBox de "Itens recém abertos no início";
 * Ajuste ao ler o arquivo de configuração da StartPage na inicialização do Visual Studio;
 * Poder incluir uma pasta na lista de projetos da StartPage;
