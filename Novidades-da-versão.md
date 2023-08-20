@@ -1,3 +1,8 @@
+4.0.1.3
+* Ajuste na menu de Documentação que não abria;
+* Ajuste ao abrir uma solution/projeto da Página inicial;
+* Exibir Pastas na lista de itens do menu "Abrir solution/projeto da página inicial;
+
 4.0.1.1
 * Ajuste no CheckBox de "Itens recém abertos no início";
 * Ajuste ao ler o arquivo de configuração da StartPage na inicialização do Visual Studio;
