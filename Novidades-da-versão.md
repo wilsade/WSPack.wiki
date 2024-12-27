@@ -1,3 +1,6 @@
+4.0.1.5
+* Pequeno ajuste interno ao carregar projetos da solution;
+
 4.0.1.3
 * Ajuste na menu de Documentação que não abria;
 * Ajuste ao abrir uma solution/projeto da Página inicial;
