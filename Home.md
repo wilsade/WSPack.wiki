@@ -11,3 +11,4 @@ Dentre elas, destacam-se:
 Acesse o menu ao lado para acessar os tópicos.
 
 Clique [aqui](https://github.com/wilsade/WSPack/wiki/Novidades-da-versão) para acessar as novidades da versão.
+Clique [aqui](https://marketplace.visualstudio.com/items?itemName=Wilsade.WSPack2022) para acessar a Galeria do Visual Studio 2022.
