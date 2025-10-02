@@ -17,6 +17,10 @@ Ao salvar um documento, é possível disparar automaticamente o comando **Format
   * Valor default: **false**;
 * **Extensões válidas**: Apenas arquivos com estas extensões serão formatados. Separe as extensões por ; (ponto e vírgula).
   * Exemplo: `cs; xml`;
+* **Normalização de quebras de linha**: Ao salvar o documento, é possível normalizar as quebras de linhas conforme a opção selecionada:
+  * CRLF: Carriage Return + Line Feed. Representação: \r\n (Windows);
+  * LF: Line Feed. Representação: \n (Linux e macOS);
+  * CR: Carriage Return. Representação: \r (macOS clássico, obsoleto);
 
 ## Outros
 * **Arquivos de configuração**: Informe o caminho onde serão salvos os arquivos de configuração gerados pelo WSPack;
