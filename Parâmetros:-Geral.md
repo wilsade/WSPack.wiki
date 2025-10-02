@@ -18,9 +18,21 @@ Ao salvar um documento, é possível disparar automaticamente o comando **Format
 * **Extensões válidas**: Apenas arquivos com estas extensões serão formatados. Separe as extensões por ; (ponto e vírgula).
   * Exemplo: `cs; xml`;
 * **Normalização de quebras de linha**: Ao salvar o documento, é possível normalizar as quebras de linhas conforme a opção selecionada:
+  * Default: Não faz a normalização (valor padrão);
   * CRLF: Carriage Return + Line Feed. Representação: \r\n (Windows);
   * LF: Line Feed. Representação: \n (Linux e macOS);
   * CR: Carriage Return. Representação: \r (macOS clássico, obsoleto);
+
+## GIT
+* **Exibir Pull no Solution Explorer**: Exibir um botão no painel do Solution Explorer para fazer Pull;
+* **Fazer Pull ao abrir Solution**: Faz o Pull automaticamente ao abrir a solution. Possui as seguintes opções:
+  * **Não**: Não faz o Pull (valor padrão);
+  * **À cada hora**: Faz o Pull à cada hora. Se a solution for aberta mais de uma vez dentro da mesma hora, faz o Pull uma única vez;
+  * **À cada duas horas**: Faz o Pull à cada duas horas;
+  * **À cada três horas**: Faz o Pull à cada três horas;
+  * **À cada quatro horas**: Faz o Pull à cada quatro horas;
+  * **Uma vez ao dia**: Faz o Pull uma vez ao dia;
+  * **Sempre**: Faz o Pull sempre, ou seja, à cada solution aberta, o Pull será feito;
 
 ## Outros
 * **Arquivos de configuração**: Informe o caminho onde serão salvos os arquivos de configuração gerados pelo WSPack;
