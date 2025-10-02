@@ -1,3 +1,7 @@
+4.0.2.1
+* Melhorar a busca por projetos cadastrados na StartPage: Agora é possível fazer a busca também pelo título;
+* Implementação para normalizar quebras de linhas ao salvar o documento. Disponível na tela de parâmetros do WSPack;
+
 4.0.1.5
 * Pequeno ajuste interno ao carregar projetos da solution;
 
