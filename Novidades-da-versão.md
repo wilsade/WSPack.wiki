@@ -1,3 +1,7 @@
+4.0.3.2
+* Opção para exportar as regras para arquivo json;
+* Ajuste no menu de contexto no controle de definição de Template de Check-in;
+
 4.0.2.1
 * Melhorar a busca por projetos cadastrados na StartPage: Agora é possível fazer a busca também pelo título;
 * Implementação para normalizar quebras de linhas ao salvar o documento. Disponível na tela de parâmetros do WSPack;
