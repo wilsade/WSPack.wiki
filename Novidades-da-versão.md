@@ -1,5 +1,5 @@
-4.0.3.2
-* Opção para exportar as regras para arquivo json;
+4.0.3.3
+* Opção para exportar as regras de documentação para arquivo json;
 * Ajuste no menu de contexto no controle de definição de Template de Check-in;
 
 4.0.2.1
